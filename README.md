@@ -15,6 +15,10 @@ FreeBlock is a social app that helps University of Utah students turn the gaps i
   <img src="https://freeblock.org/assets/img/tutorial/recap_and_badges/recap.webp" width="23%" alt="Opening slide of the Fall 2026 semester recap">
 </p>
 
+## Demo
+
+**[Download the demo video](https://github.com/Anshi2208/FreeBlock/raw/main/FreeBlock_Demo_web.mp4)** (MP4, 6 minutes, 22 MB). It walks through the app's main features and tech stack.
+
 ## The problem
 
 College schedules are full of short gaps: an hour between classes, a free afternoon, a quiet Friday night. Many students, especially new ones, spend that time alone because it is hard to see who else is free. Group chats and campus calendars help, but neither one shows who is around right now and what they are doing.
