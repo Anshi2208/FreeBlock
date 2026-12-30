@@ -64,9 +64,9 @@ I'm **Anshika Gupta**. I led backend development and owned the campus events fea
 | Name | Role | Highlights |
 | --- | --- | --- |
 | **[Anshika Gupta](https://www.linkedin.com/in/anshikagupta2208)** | Back-End Developer | Backend development, campus events pipeline |
-| **[Christina Dong](https://www.linkedin.com/in/christinadongslc/)** | Full-Stack Engineer | UI design, relational database, real-time updates, Campus Now |
-| **[David Thatcher](https://www.linkedin.com/in/david-a-thatcher)** | Mobile App Developer | Mobile app development, invitation designer, social cross-posting |
-| **[Meena Balamurugan](https://www.linkedin.com/in/meenabalamurugan)** | Database Engineer | Data model, recommendations, accounts and safety, recap and badges |
+| **Christina Dong** | Full-Stack Engineer | UI design, relational database, real-time updates, Campus Now |
+| **David Thatcher** | Mobile App Developer | Mobile app development, invitation designer, social cross-posting |
+| **Meena Balamurugan** | Database Engineer | Data model, recommendations, accounts and safety, recap and badges |
 
 ## Architecture
 
