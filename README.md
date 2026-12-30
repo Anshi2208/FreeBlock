@@ -64,9 +64,13 @@ I'm **Anshika Gupta**. I led backend development and owned the campus events fea
 | Name | Role | Highlights |
 | --- | --- | --- |
 | **[Anshika Gupta](https://www.linkedin.com/in/anshikagupta2208)** | Back-End Developer | Backend development, campus events pipeline |
-| **Christina Dong** | Full-Stack Engineer | UI design, relational database, real-time updates, Campus Now |
-| **David Thatcher** | Mobile App Developer | Mobile app development, invitation designer, social cross-posting |
-| **Meena Balamurugan** | Database Engineer | Data model, recommendations, accounts and safety, recap and badges |
+| **Christina Dong** | Full-Stack Engineer | Campus Now, photo and video moderation, notifications, profiles |
+| **David Thatcher** | Mobile App Developer | Explore feed, real-time chat, map view, invitation designer, landing page |
+| **Meena Balamurugan** | Database Engineer | Database schema, schedule-aware recommendations, My Schedule, recap and badges |
+
+## User testing
+
+In October and November 2026, we ran recurring feedback sessions with 15 students from four Utah universities, including commuter, graduate and international students. Their feedback led us to fix bugs, refresh pages automatically, sort notifications and add location autocomplete.
 
 ## Architecture
 
