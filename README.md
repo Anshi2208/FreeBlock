@@ -68,10 +68,6 @@ I'm **Anshika Gupta**. I led backend development and owned the campus events fea
 | **David Thatcher** | Mobile App Developer | Explore feed, real-time chat, map view, invitation designer, landing page |
 | **Meena Balamurugan** | Database Engineer | Database schema, schedule-aware recommendations, My Schedule, recap and badges |
 
-## User testing
-
-In October and November 2026, we ran recurring feedback sessions with 15 students from four Utah universities, including commuter, graduate and international students. Their feedback led us to fix bugs, refresh pages automatically, sort notifications and add location autocomplete.
-
 ## Architecture
 
 One Expo codebase serves iOS, Android and the web. Supabase provides the backend, and row-level security policies protect data access.
