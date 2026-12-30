@@ -17,6 +17,10 @@ FreeBlock is a social app that helps University of Utah students turn the gaps i
 
 ## Demo
 
+
+https://github.com/user-attachments/assets/a36a745a-8710-402c-907b-bd8719a19956
+
+
 **[Download the demo video](https://github.com/Anshi2208/FreeBlock/raw/main/FreeBlock_Demo_web.mp4)** (MP4, 6 minutes, 22 MB). It walks through the app's main features and tech stack.
 
 ## The problem
